@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"my-mcp": {
+			"command": "docker",
+			"args": ["run", "-i", "--rm","ely/studentmcp:latest"],
+		}
+	},
+	"inputs": []
+}
